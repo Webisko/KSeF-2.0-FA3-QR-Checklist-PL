@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-05-14T14:20:00Z</DataWytworzeniaFa>
+    <SystemInfo>KSeF Studio (ksefstudio.pl) - Safe Commercial Annex Generator</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>5261040828</NIP>
+      <Nazwa>TECH-INSTAL SYSTEMY GRZEWCZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Konstruktorska 12A</AdresL1>
+      <AdresL2>02-673 Warszawa</AdresL2>
+    </Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>6762481923</NIP>
+      <Nazwa>INWEST-BUD DEWELOPER SPÓŁKA AKCYJNA</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Królewska 54</AdresL1>
+      <AdresL2>30-081 Kraków</AdresL2>
+    </Adres>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-05-14</P_1>
+    <P_1M>Warszawa</P_1M>
+    <P_2>FV/2026/05/ANNEX-09</P_2>
+    <P_6>2026-05-14</P_6>
+    <P_13_1>28400.00</P_13_1>
+    <P_14_1>6532.00</P_14_1>
+    <P_15>34932.00</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>1</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <DodatkowyOpis>
+      <NrWiersza>1</NrWiersza>
+      <Klucz>KOSZTORYS_WYKONAWCZY_ETAP_1</Klucz>
+      <Wartosc>Demontaż starego kotła, próba ciśnieniowa instalacji podłogowej (6 pętli, ciśnienie próbne 6 bar przez 24h), płukanie chemiczne inhibitorami korozji Sentinel X100 – 4800,00 zł netto</Wartosc>
+    </DodatkowyOpis>
+    <DodatkowyOpis>
+      <NrWiersza>1</NrWiersza>
+      <Klucz>KOSZTORYS_WYKONAWCZY_ETAP_2</Klucz>
+      <Wartosc>Dostawa i posadowienie jednostki zewnętrznej na fundamencie wibroizolacyjnym, wykonanie przepustów ściennych, podłączenie zasobnika CWU 300L ze stali nierdzewnej – 16200,00 zł netto</Wartosc>
+    </DodatkowyOpis>
+    <DodatkowyOpis>
+      <NrWiersza>1</NrWiersza>
+      <Klucz>PROTOKOL_ODBIORU_POMIARY</Klucz>
+      <Wartosc>Pomiary rezystancji izolacji obwodu zasilającego 5x4mm2 (R_iso &gt; 500 MOhm), sprawdzenie zadziałania wyłącznika różnicowoprądowego RCD Typ B, konfiguracja krzywej grzewczej i protokół gwarancyjny – 7400,00 zł netto</Wartosc>
+    </DodatkowyOpis>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Kompleksowe wykonanie kotłowni i instalacji pompy ciepła zgodnie ze specyfikacją odbiorową</P_7>
+      <P_8A>kpl.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>28400.00</P_9A>
+      <P_11>28400.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <Platnosc>
+      <TerminPlatnosci>
+        <Termin>2026-05-28</Termin>
+      </TerminPlatnosci>
+      <FormaPlatnosci>6</FormaPlatnosci>
+      <RachunekBankowy>
+        <NrRB>61109010140000071219812874</NrRB>
+        <NazwaBanku>Santander Bank Polska S.A.</NazwaBanku>
+      </RachunekBankowy>
+    </Platnosc>
+  </Fa>
+</Faktura>

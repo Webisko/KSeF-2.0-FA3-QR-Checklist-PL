@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/" xmlns:etd="http://crd.gov.pl/xml/schematy/dziedzinowe/mf/2022/01/05/eD/DefinicjeTypy/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-05-14T10:15:30Z</DataWytworzeniaFa>
+    <SystemInfo>KSeF Studio (ksefstudio.pl) v1.0 Local-First</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>5261040828</NIP>
+      <Nazwa>TECH-INSTAL SYSTEMY GRZEWCZE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Konstruktorska 12A</AdresL1>
+      <AdresL2>02-673 Warszawa</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>biuro@tech-instal-demo.pl</Email>
+      <Telefon>+48221002030</Telefon>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>6762481923</NIP>
+      <Nazwa>INWEST-BUD DEWELOPER SPÓŁKA AKCYJNA</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Królewska 54</AdresL1>
+      <AdresL2>30-081 Kraków</AdresL2>
+    </Adres>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-05-14</P_1>
+    <P_1M>Warszawa</P_1M>
+    <P_2>FV/2026/05/0142</P_2>
+    <P_6>2026-05-14</P_6>
+    <P_13_1>14500.00</P_13_1>
+    <P_14_1>3335.00</P_14_1>
+    <P_15>17835.00</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>1</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <UU_ID>wiersz-001</UU_ID>
+      <P_7>Montaż i uruchomienie powietrznej pompy ciepła 12 kW wraz z buforem c.o. (tryb Offline24 art. 106nda)</P_7>
+      <P_8A>usł.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>12000.00</P_9A>
+      <P_11>12000.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <FaWiersz>
+      <NrWierszaFa>2</NrWierszaFa>
+      <UU_ID>wiersz-002</UU_ID>
+      <P_7>Zestaw zaworów bezpieczeństwa, grupa pompowa i filtr magnetyczny</P_7>
+      <P_8A>kpl.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>2500.00</P_9A>
+      <P_11>2500.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+    <Platnosc>
+      <TerminPlatnosci>
+        <Termin>2026-05-28</Termin>
+      </TerminPlatnosci>
+      <FormaPlatnosci>6</FormaPlatnosci>
+      <RachunekBankowy>
+        <NrRB>61109010140000071219812874</NrRB>
+        <NazwaBanku>Santander Bank Polska S.A.</NazwaBanku>
+        <OpisRachunku>Rachunek rozliczeniowy PLN + VAT (Split Payment)</OpisRachunku>
+      </RachunekBankowy>
+    </Platnosc>
+  </Fa>
+  <Stopka>
+    <Informacje>
+      <StopkaFaktury>Faktura wystawiona w trybie Offline24 (art. 106nda ustawy o VAT). Zweryfikowano w KSeF Studio (Urząd-Safe 1:1).</StopkaFaktury>
+    </Informacje>
+  </Stopka>
+</Faktura>
